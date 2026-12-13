@@ -1,0 +1,16 @@
+{
+  "schema": "agents.capabilities/v1",
+  "capabilities": [
+    {
+      "id": "rhythmic-foundation-app.build-notes",
+      "summary": "Read the project’s historical app build and migration notes.",
+      "module": "NOTES.md",
+      "operation": "Read the recorded build notes and their limitations. The repository does not supply a fresh application compilation, deployment, or runtime.",
+      "evidence": [
+        "README.md"
+      ],
+      "accepts": [],
+      "produces": []
+    }
+  ]
+}
